@@ -1,3 +1,3 @@
-name: Tesserae Add-on Repository
-url: https://github.com/dmellok/homeassistant-tesserae-addon
-maintainer: dmellok
+name: Tesserae Add-on Repository (gerritb fork)
+url: https://github.com/gerritb/homeassistant-tesserae-addon
+maintainer: gerritb

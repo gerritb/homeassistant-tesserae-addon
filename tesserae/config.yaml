@@ -1,8 +1,8 @@
-name: Tesserae
-version: "0.547.0"
+name: Tesserae (local image server)
+version: "0.547.0-local.1"
 slug: tesserae
 description: Self-hosted dashboard companion for e-ink panels. Compose dashboards in a browser, render headless, push to your Pi / ESP32 / Kindle / TRMNL device.
-url: https://github.com/dmellok/tesserae
+url: https://github.com/gerritb/tesserae
 arch:
   - aarch64
   - amd64
@@ -42,7 +42,7 @@ map:
   # frames into HA's media folder (/media) so it can hand HA's
   # OpenDisplay integration a media-source id for opendisplay.upload_image.
   - media:rw
-image: ghcr.io/dmellok/tesserae
+image: ghcr.io/gerritb/tesserae
 # HA Supervisor sets these on the container before it starts. Together
 # they tell Tesserae:
 #   * to bypass its own password gate when X-Ingress-Path is present
