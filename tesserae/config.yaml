@@ -1,5 +1,5 @@
 name: Tesserae (local image server)
-version: "0.560.0-local.1"
+version: "0.560.0-local.2"
 slug: tesserae
 description: Self-hosted dashboard companion for e-ink panels. Compose dashboards in a browser, render headless, push to your Pi / ESP32 / Kindle / TRMNL device.
 url: https://github.com/gerritb/tesserae
